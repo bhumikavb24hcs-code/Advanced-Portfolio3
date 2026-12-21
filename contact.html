@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | My Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">My<span>Portfolio.</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a class="active" href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="page">
+  <p class="tag">GET IN TOUCH</p>
+  <h1>Contact <span>Me</span></h1>
+
+  <form id="contactForm" class="contact-form">
+    <label for="name">Your Name</label>
+    <input id="name" type="text" placeholder="Enter your name" required>
+
+    <label for="email">Your Email</label>
+    <input id="email" type="email" placeholder="Enter your email" required>
+
+    <label for="message">Your Message</label>
+    <textarea id="message" rows="6" placeholder="Write your message" required></textarea>
+
+    <button class="btn" type="submit">Send Message</button>
+    <p id="formStatus" aria-live="polite"></p>
+  </form>
+</main>
+
+<footer>© 2026 My Portfolio. All Rights Reserved.</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
